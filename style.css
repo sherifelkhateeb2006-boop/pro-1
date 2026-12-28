@@ -1,0 +1,300 @@
+/*  start of globalvalues */
+body {
+    font-family: "Inter", sans-serif;
+    margin: 0;
+}
+
+* {
+    box-sizing: border-box;
+}
+input{
+   padding: 16px 34px; 
+   /* border: 1px rgb(0, 0, 0); */
+  
+   
+   border: 1px solid oklch(87.2% .01 258.338);
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 24px;
+  font-size: 20px;
+ 
+}
+
+.container {
+    width: 70%;
+    margin: auto;
+}
+
+.main-color {
+    color: #101828;
+
+}
+
+.main-pading {
+    padding: 80px 24px;
+}
+
+.main-heading {
+    font-weight: 700;
+    font-size: 35px;
+ margin-bottom: 24px;
+    color: #101828;
+}
+
+.main-subheading {
+    font-size: 20px;
+    color: #4a5565;
+    line-height: 1.3;
+}
+
+.f-left {
+    float: left;
+}
+
+.clear {
+    clear: both;
+}
+
+.d-inlinblock {
+    display: inline-block;
+}
+
+.main-cards {
+    padding: 32px;
+    border-radius: 16px;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* end of globalvalues  */
+
+/* start of hero section */
+.width-45 {
+    width: 45%;
+}
+.border-raduis{
+    border-radius: 15px;
+}
+.hero img {
+    width: 80%;
+}
+h1{
+    font-size: 65px;
+}
+.butn{
+    margin: 10px;
+}
+.hero .butns div{
+ 
+  padding:16px 32px ;
+
+}
+.hero .butns .butn-1{
+  background-color: #000000;
+  color: #fff;
+border: 1px solid oklch(87.2% .01 258.338);
+  border-radius: 15px;
+}
+.butn-2{
+   
+background-color: oklch(94.921% 0.00427 271.37);
+ border-radius: 15px ;
+ border: 1px solid oklch(87.2% .01 258.338);
+ 
+}
+/* end of hero section */
+
+/* start of why us section  */
+
+.whyus .cards .card{
+    width: 32%;
+    height: 280px;
+
+}
+.cardI{
+    background-color:#DBEAFE;
+    margin-right: 2%;
+    border:2px oklch(88.2% .059 254.128);;
+}
+.cardII{
+    background-color:#D0FAE5 ;
+     margin-right: 2%;
+     border:2px oklch(90.5% .093 164.15);;
+   
+}
+.cardIII{
+    background-color: #F3E8FF;
+    border:2px oklch(90.2% .063 306.703);;
+       
+}
+.shap{
+    width: 50px;
+    height: 50px;
+    margin: 20px auto;
+    border-radius: 10px;
+    padding: 9px;
+}
+.white{
+    width: 32px;
+    height: 32px;
+    background-color: aliceblue;
+ 
+    
+}
+.whyus .cardI .shap{
+background-color: #155DFC;
+}
+.whyus .cardII .shap{
+background-color: #009966;
+}
+.whyus .cardIII .shap{
+background-color: #9810FA;
+}
+.whyus .cardI .white{
+    border-radius: 10px;
+}
+.whyus .cardII .white{
+    border-radius: 20px;
+}
+.whyus .cardIII .white{
+    border-radius: 10px;
+}
+/* end of whyUs section  */
+/* start of moreThan  */
+
+.section{
+    width: 48%;
+  margin-bottom: 40px;
+}
+img
+{
+    width: 100;
+}
+.section img{
+    width: 95%;
+    border-radius: 20px;
+    
+}
+.item{
+    padding-bottom: 10px;
+    padding-left: 10px;
+    border-left: 4px solid #101828 ;
+  
+}
+.moreThan .section h2{
+    margin-top:  0;
+}
+/*  end of moreThan*/
+/* start of What Our Members Say  */
+.what-our{
+    background-color: #F9FAFB;
+}
+.subtitle{
+    font-size: 12px;
+    color:oklch(37.3% .034 259.733) ;
+    line-height: 1.7;
+}
+.what-our .cards .img{
+    width: 50px ;
+    border-radius: 50%;
+    overflow: hidden;
+    
+}
+.what-our .cards img{
+    width: 100%;
+}
+.what-our .cards .card{
+    width: 32%;
+   margin-bottom: 64px;
+}
+.what-our .content .info h3{
+    margin-top: 0;
+    margin-left: 5px;
+    margin-bottom: 2;
+} 
+.what-our .content .info p{
+    margin-top: 0;
+    margin-left: 10px;
+}
+/*  */
+.co{
+   
+ background-color:#F1F5F9;
+ border-radius: 20px;
+ overflow:hidden ;
+ border: 1px solid oklch(92.9% .013 255.508);
+}
+.value-card{
+ width: 25%;
+padding: 20px;
+text-align: center;
+   
+}
+
+
+
+/* end of What Our Members Say*/
+
+/* start of form section */
+
+/* .form-section .container{
+    width: 30%;
+    margin: auto;
+} */
+
+.form-section label{
+display: block;
+margin-bottom:12px;
+font-size: 16px;
+line-height: normal;
+ font-size: 18px;
+ line-height: 28px;
+
+}
+.form-group .form-control{
+    width: 48%;
+  
+}
+
+.form-section .form-control.first{
+    margin-right: 4%;
+}
+form{
+    width: 800px;
+    height: 772px;
+    background-color: #F9FAFB;
+    padding: 48px;
+    margin: auto;
+}
+.form-section .form-control.w-full{
+    width:100%;
+}
+
+select{
+    width: 100%;
+   
+    padding: 16px 34px; 
+     border: 1px solid oklch(87.2% .01 258.338);
+      border-radius: 10px;
+      font-size: 20px;
+      margin-bottom: 24px;
+  
+
+}
+#FitnessGoals{
+    padding: 40px 50px;
+}
+::placeholder{
+    font-size: 20px;
+}
+.bt{
+    padding: 16px 32px;
+    width: 100%;
+    background-color: #000000;
+    color: #FFFFFF;
+    font-size: 20px;
+    line-height: 28px;
+    border-radius: 10px;
+}
